@@ -3,13 +3,12 @@
 </p>
  
 <p align="center">
-  📊 Data Analyst na <b>Asimov Jr.</b> &nbsp;·&nbsp; 🎓 Engenharia de Produção na <b>UNIFEI</b> (2028)
+  📊 Analista de Dados na <b>Asimov Jr.</b> &nbsp;·&nbsp; 🎓 Engenharia de Produção na <b>UNIFEI</b> (2028)
 </p>
  
 <p align="center">
   <a href="https://www.linkedin.com/in/ana-beatriz-mendes-de-sousa-a1b0a719a/">
-    <img src="https://img.shields.io/badge/LinkedIn-e07a5f?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />  </a>
 </p>
  
 ## 👩🏻‍💻 Sobre mim
@@ -25,8 +24,7 @@ Tenho interesse em tecnologia, análise de dados, inteligência artificial e mer
   <img alt="Power Query" title="Power Query" width="35px" style="padding-right: 10px;" src="https://events.berkeley.edu/live/image/gid/111/width/300/height/281/crop/1/11090_Icon-Power-Query.rev.1749761582.png" />
   <img alt="Excel" title="Excel" width="35px" style="padding-right: 10px;" src="https://upload.wikimedia.org/wikipedia/commons/e/e3/Microsoft_Office_Excel_%282019%E2%80%932025%29.svg" />
   <img alt="n8n" title="n8n" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/n8n/n8n-original.svg" />
-  <img alt="WordPress" title="WordPress" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/wordpress/wordpress-plain.svg" />
-  <img alt="HTML5" title="HTML5" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
+  <img alt="WordPress" title="WordPress" width="30px" style="padding-right: 10px;" src="https://cdn.simpleicons.org/wordpress/21759B" />  <img alt="HTML5" title="HTML5" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
   <img alt="CSS3" title="CSS3" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
 </p>
  
@@ -38,7 +36,7 @@ Automação da coleta e análise de pesquisas organizacionais com n8n e IA, gera
 `n8n` `Gemini` `Python` `Streamlit` `Google APIs`
  
 ### 📊 Dashboard Comercial · Asimov Jr.
-Automatização do tratamento de dados do CRM Ploomes e desenvolvimento de dashboards para acompanhamento de leads, atividades e indicadores comerciais.
+Automatização do tratamento de dados do CRM Ploomes e desenvolvimento de dashboards para acompanhamento de leads, atividades, indicadores comerciais e performance da equipe.
  
 `Power BI` `Power Query` `DAX` `Excel` `Ploomes`
  
