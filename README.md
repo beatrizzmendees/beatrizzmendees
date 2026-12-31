@@ -20,9 +20,9 @@ Tenho interesse em tecnologia, análise de dados, inteligência artificial e mer
 <p>
   <img alt="Python" title="Python" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
   <img alt="PostgreSQL" title="PostgreSQL" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" />
-  <img alt="Power BI" title="Power BI" width="35px" style="padding-right: 10px;" src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" />
-  <img alt="Power Query" title="Power Query" width="35px" style="padding-right: 10px;" src="https://events.berkeley.edu/live/image/gid/111/width/300/height/281/crop/1/11090_Icon-Power-Query.rev.1749761582.png" />
-  <img alt="Excel" title="Excel" width="35px" style="padding-right: 10px;" src="https://upload.wikimedia.org/wikipedia/commons/e/e3/Microsoft_Office_Excel_%282019%E2%80%932025%29.svg" />
+  <img alt="Power BI" title="Power BI" width="30px" style="padding-right: 10px;" src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" />
+  <img alt="Power Query" title="Power Query" width="30px" style="padding-right: 10px;" src="https://events.berkeley.edu/live/image/gid/111/width/300/height/281/crop/1/11090_Icon-Power-Query.rev.1749761582.png" />
+  <img alt="Excel" title="Excel" width="30px" style="padding-right: 10px;" src="https://upload.wikimedia.org/wikipedia/commons/e/e3/Microsoft_Office_Excel_%282019%E2%80%932025%29.svg" />
   <img alt="n8n" title="n8n" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/n8n/n8n-original.svg" />
   <img alt="WordPress" title="WordPress" width="30px" style="padding-right: 10px;" src="https://cdn.simpleicons.org/wordpress/21759B" />  <img alt="HTML5" title="HTML5" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
   <img alt="CSS3" title="CSS3" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
